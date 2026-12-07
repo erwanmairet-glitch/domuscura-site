@@ -131,3 +131,27 @@ section{padding:clamp(64px,8vw,104px) clamp(20px,6vw,80px)}
 .foot-sect a:hover{text-decoration:underline}
 
 .rate-vat{margin:12px 0 0;font-size:13px;color:var(--muted)}
+
+/* Abonnements */
+.plans{background:var(--paper)}
+.plan-main{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;background:var(--ink);color:var(--paper);border-radius:8px;padding:clamp(24px,4vw,40px);margin-top:28px}
+.plan-price{display:flex;flex-direction:column;gap:4px}
+.plan-name{font-family:var(--f-display);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:1rem;color:var(--copper-lt)}
+.plan-amount{font-family:var(--f-display);font-weight:700;font-size:clamp(3.6rem,8vw,5.2rem);line-height:1;letter-spacing:-2px;white-space:nowrap}
+.plan-per{color:#C9D6E0;font-size:1.05rem}
+.plan-tag{align-self:flex-start;margin-top:8px;background:var(--copper);color:#fff;font-weight:700;font-size:.85rem;padding:4px 10px;border-radius:3px}
+.plan-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.plan-list li{position:relative;padding-left:30px;font-size:1.08rem;font-weight:600}
+.plan-list li b{color:#E7CDB4}
+.plan-list li::before{content:"";position:absolute;left:4px;top:4px;width:8px;height:15px;border:solid #E7CDB4;border-width:0 3px 3px 0;transform:rotate(45deg)}
+.plan-up{font-family:var(--f-display);font-weight:700;color:var(--copper);margin:28px 0 12px}
+.plan-more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.plan-card{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:20px 22px}
+.plan-card .plan-name{color:var(--ink)}
+.plan-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.plan-small{font-family:var(--f-display);font-weight:700;font-size:1.9rem;color:var(--copper);white-space:nowrap}
+.plan-small small{font-family:var(--f-text);font-weight:500;font-size:.85rem;color:var(--muted)}
+.plan-card p{margin:0;color:var(--muted)}
+.plan-card p b{color:var(--ink)}
+.plan-note{margin-top:16px;font-size:.92rem;color:var(--muted)}
+@media (max-width:700px){.plan-main,.plan-more{grid-template-columns:minmax(0,1fr)}}
