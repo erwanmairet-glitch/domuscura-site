@@ -129,3 +129,5 @@ section{padding:clamp(64px,8vw,104px) clamp(20px,6vw,80px)}
 .foot-sect ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;margin:0;padding:0}
 .foot-sect a{color:var(--muted);text-decoration:none}
 .foot-sect a:hover{text-decoration:underline}
+
+.rate-vat{margin:12px 0 0;font-size:13px;color:var(--muted)}
