@@ -64,6 +64,7 @@
       <li><span class="n">04</span><div><strong>Garde des clés et accueil</strong><span>Vos clés en lieu sûr, l’accueil de vos proches, d’un artisan ou de vos voyageurs.</span></div></li>
       <li><span class="n">05</span><div><strong>Ménage et linge</strong><span>Avant et après vos séjours, ou entre deux locations.</span></div></li>
       <li><span class="n">06</span><div><strong>Intervention rapide</strong><span>Fuite, panne de chauffage, disjoncteur, ballon d’eau chaude : nos artisans interviennent vite, sans que vous ayez à chercher quelqu’un depuis chez vous.</span></div></li>
+      <li><span class="n">07</span><div><strong>Entretien des espaces verts</strong><span>Tonte, taille des haies, débroussaillage et ramassage des feuilles, au rythme des saisons : le jardin reste propre, même quand vous n’êtes pas là.</span></div></li>
     </ol>
   </section>
 
@@ -138,7 +139,7 @@
     <h2>De Cherbourg à Portbail, depuis deux bases</h2>
     <p class="section-lead">Nos équipes partent de Cherbourg et des Pieux. Toute la zone est à moins d’une demi-heure : nous passons vite, même en urgence.</p>
     <div id="map" class="map" role="img" aria-label="Carte de la zone d’intervention de Domus Cura, de Cherbourg et La Hague à Portbail"></div>
-    <ul class="zone-list"><li><a href="/secteurs/cherbourg-en-cotentin.html">Cherbourg-en-Cotentin</a></li><li><a href="/secteurs/la-hague.html">La Hague</a></li><li><a href="/secteurs/siouville-hague.html">Siouville-Hague</a></li><li><a href="/secteurs/les-pieux.html">Les Pieux</a></li><li><a href="/secteurs/flamanville-dielette.html">Flamanville et Diélette</a></li><li><a href="/secteurs/surtainville-le-rozel.html">Surtainville et Le Rozel</a></li><li><a href="/secteurs/barneville-carteret.html">Barneville-Carteret</a></li><li><a href="/secteurs/portbail-sur-ouve.html">Portbail-sur-Ouve</a></li></ul>
+    <ul class="zone-list"><li><a href="/secteurs/cherbourg-en-cotentin.html">Cherbourg-en-Cotentin</a></li><li><a href="/secteurs/la-hague.html">La Hague</a></li><li><a href="/secteurs/siouville-hague.html">Siouville-Hague</a></li><li><a href="/secteurs/les-pieux.html">Les Pieux</a></li><li><a href="/secteurs/flamanville-dielette.html">Flamanville et Diélette</a></li><li><a href="/secteurs/surtainville-le-rozel.html">Surtainville et Le Rozel</a></li><li><a href="/secteurs/barneville-carteret.html">Barneville-Carteret</a></li><li><a href="/secteurs/portbail-sur-ouve.html">Portbail-sur-Ouve</a></li><li>Raids et alentours</li></ul>
   </section>
 
   <section class="signup" id="inscription">
@@ -174,7 +175,8 @@
   if (!window.L) return;
   var pts = [{"n": "Cherbourg-en-Cotentin", "u": "/secteurs/cherbourg-en-cotentin.html", "a": 49.6386, "o": -1.6164}, {"n": "La Hague", "u": "/secteurs/la-hague.html", "a": 49.664, "o": -1.84}, {"n": "Siouville-Hague", "u": "/secteurs/siouville-hague.html", "a": 49.5608, "o": -1.8414}, {"n": "Les Pieux", "u": "/secteurs/les-pieux.html", "a": 49.5128, "o": -1.8058}, {"n": "Flamanville et Diélette", "u": "/secteurs/flamanville-dielette.html", "a": 49.539, "o": -1.864}, {"n": "Surtainville et Le Rozel", "u": "/secteurs/surtainville-le-rozel.html", "a": 49.472, "o": -1.827}, {"n": "Barneville-Carteret", "u": "/secteurs/barneville-carteret.html", "a": 49.3836, "o": -1.7569}, {"n": "Portbail-sur-Ouve", "u": "/secteurs/portbail-sur-ouve.html", "a": 49.3356, "o": -1.6956}];
   var bases = [{n: "Base de Cherbourg", a: 49.6386, o: -1.6164, r: 20000}, {n: "Base des Pieux", a: 49.5128, o: -1.8058, r: 22000}];
-  var map = L.map("map", {scrollWheelZoom: false});
+  var extra = [{n: "Raids", a: 49.2094, o: -1.3449}];
+  var map = L.map("map", {scrollWheelZoom: false, zoomSnap: 0.5});
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom: 18, attribution: "&copy; contributeurs OpenStreetMap"}).addTo(map);
   bases.forEach(function (b) {
     L.circle([b.a, b.o], {radius: b.r, color: "#A34E36", weight: 1, fillColor: "#A34E36", fillOpacity: 0.08}).addTo(map);
@@ -183,7 +185,10 @@
   pts.forEach(function (p) {
     L.circleMarker([p.a, p.o], {radius: 6, color: "#fff", weight: 2, fillColor: "#A34E36", fillOpacity: 1}).addTo(map).bindPopup('<a href="' + p.u + '">' + p.n + '</a>');
   });
-  map.setView([49.5, -1.74], window.innerWidth < 700 ? 9 : 10);
+  extra.forEach(function (p) {
+    L.circleMarker([p.a, p.o], {radius: 7, color: "#fff", weight: 2, fillColor: "#A34E36", fillOpacity: 1}).addTo(map).bindTooltip(p.n, {permanent: true, direction: "right", offset: [8, 0]});
+  });
+  map.setView([49.43, -1.6], window.innerWidth < 700 ? 8.5 : 9.5);
 })();
 </script>
 <script type="module" src="/app.js"></script>
