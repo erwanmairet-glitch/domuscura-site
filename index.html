@@ -174,7 +174,7 @@
 (function () {
   if (!window.L) return;
   var pts = [{"n": "Cherbourg-en-Cotentin", "u": "/secteurs/cherbourg-en-cotentin.html", "a": 49.6386, "o": -1.6164}, {"n": "La Hague", "u": "/secteurs/la-hague.html", "a": 49.664, "o": -1.84}, {"n": "Siouville-Hague", "u": "/secteurs/siouville-hague.html", "a": 49.5608, "o": -1.8414}, {"n": "Les Pieux", "u": "/secteurs/les-pieux.html", "a": 49.5128, "o": -1.8058}, {"n": "Flamanville et Diélette", "u": "/secteurs/flamanville-dielette.html", "a": 49.539, "o": -1.864}, {"n": "Surtainville et Le Rozel", "u": "/secteurs/surtainville-le-rozel.html", "a": 49.472, "o": -1.827}, {"n": "Barneville-Carteret", "u": "/secteurs/barneville-carteret.html", "a": 49.3836, "o": -1.7569}, {"n": "Portbail-sur-Ouve", "u": "/secteurs/portbail-sur-ouve.html", "a": 49.3356, "o": -1.6956}];
-  var bases = [{n: "Base de Cherbourg", a: 49.6386, o: -1.6164, r: 28000}, {n: "Base des Pieux", a: 49.5128, o: -1.8058, r: 22000}, {n: "Base de Raids", a: 49.2094, o: -1.3449, r: 32000}];
+  var bases = [{n: "Base de Cherbourg", a: 49.6386, o: -1.6164, r: 31000}, {n: "Base des Pieux", a: 49.5128, o: -1.8058, r: 22000}, {n: "Base de Raids", a: 49.2094, o: -1.3449, r: 32000}];
   var extra = [{n: "Saint-Vaast-la-Hougue", a: 49.5883, o: -1.2683}, {n: "Saint-Lô", a: 49.1157, o: -1.0907}];
   var map = L.map("map", {scrollWheelZoom: false, zoomSnap: 0.5});
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom: 18, attribution: "&copy; contributeurs OpenStreetMap"}).addTo(map);
@@ -188,7 +188,7 @@
   extra.forEach(function (p) {
     L.circleMarker([p.a, p.o], {radius: 7, color: "#fff", weight: 2, fillColor: "#A34E36", fillOpacity: 1}).addTo(map).bindTooltip(p.n, {permanent: true, direction: "right", offset: [8, 0]});
   });
-  map.setView([49.38, -1.45], window.innerWidth < 700 ? 8 : 9);
+  map.setView([49.37, -1.45], window.innerWidth < 700 ? 8 : 8.5);
 })();
 </script>
 <script type="module" src="/app.js"></script>
