@@ -171,3 +171,4 @@ section{padding:clamp(64px,8vw,104px) clamp(20px,6vw,80px)}
 .artisan-badge b{display:block;font-weight:600}
 .foot-artisan{display:flex;align-items:center;gap:8px;font-size:.75rem}
 .foot-artisan img{width:52px;height:auto}
+.coast{margin:28px 0 26px}.coast-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px}.coast-grid img{width:100%;height:260px;object-fit:cover;border-radius:8px;display:block}.coast figcaption{font-size:.85rem;color:var(--muted);margin-top:8px}@media(max-width:700px){.coast-grid{grid-template-columns:1fr 1fr}.coast-grid img{height:160px}.coast-grid img:first-child{grid-column:1/-1;height:200px}}
