@@ -185,3 +185,17 @@ section{padding:clamp(64px,8vw,104px) clamp(20px,6vw,80px)}
 .founder-me img{width:100%;height:auto;border-radius:8px;display:block}
 .founder-call a{font-weight:700;color:var(--copper);white-space:nowrap}
 @media(max-width:860px){.founder-me{grid-template-columns:minmax(0,1fr)}.founder-me img{max-width:260px}}
+
+/* Tempete, soulagement, trois images */
+.storm{background:linear-gradient(180deg,rgba(20,30,40,.55),rgba(20,30,40,.82)),url(img/tempete.jpg) center 60%/cover;min-height:660px;display:flex;align-items:flex-end}
+.storm>div{width:100%}.storm h2{color:#fff;max-width:760px;font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.08}.storm .eyebrow{color:var(--sun)}
+.storm h3{color:#fff}.storm .card{border-top-color:var(--sun)}.storm .card p{color:#e4e8ec}
+.calm{background:linear-gradient(0deg,rgba(28,20,14,.8),rgba(28,20,14,.05) 60%),url(img/salon.jpg) center/cover;min-height:640px;display:flex;align-items:flex-end}
+.calm h2{color:#fff;font-size:clamp(2rem,4.8vw,3.6rem);line-height:1.05;max-width:760px}.calm p{color:#fff;font-size:1.15rem;margin:0}
+.trio{background:var(--paper);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.trio figure{margin:0}.trio img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px;display:block}
+.trio figcaption{margin-top:12px;color:var(--muted)}.trio b{display:block;font-family:var(--f-display);font-size:1.15rem;color:var(--ink)}
+@media(max-width:760px){.trio{grid-template-columns:minmax(0,1fr)}.trio img{aspect-ratio:4/3}.calm{min-height:480px}}
+.storm{background:linear-gradient(180deg,rgba(20,30,40,.05) 0%,rgba(20,30,40,.35) 40%,rgba(20,30,40,.88) 82%),url(img/tempete.jpg) center 70%/cover;min-height:760px}
+.calm{background:linear-gradient(75deg,rgba(28,20,14,.82),rgba(28,20,14,.35) 45%,rgba(28,20,14,0) 70%),url(img/salon.jpg) center/cover}
+@media(max-width:760px){.storm{background-position:0 0,72% 60%}.calm{background:linear-gradient(0deg,rgba(28,20,14,.88),rgba(28,20,14,0) 75%),url(img/salon.jpg) center/cover}}
