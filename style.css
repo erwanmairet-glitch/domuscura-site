@@ -185,10 +185,3 @@ section{padding:clamp(64px,8vw,104px) clamp(20px,6vw,80px)}
 .founder-me img{width:100%;height:auto;border-radius:8px;display:block}
 .founder-call a{font-weight:700;color:var(--copper);white-space:nowrap}
 @media(max-width:860px){.founder-me{grid-template-columns:minmax(0,1fr)}.founder-me img{max-width:260px}}
-
-/* Photos de chantier */
-.field{background:var(--white)}
-.field-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;max-width:1120px;margin-top:28px}
-.field-grid figure{margin:0}.field-grid img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:8px;display:block}
-.field-grid figcaption{font-size:.9rem;line-height:1.4;margin-top:8px;color:var(--ink-2)}
-@media(max-width:860px){.field-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
