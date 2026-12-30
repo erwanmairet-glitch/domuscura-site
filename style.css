@@ -179,3 +179,9 @@ section{padding:clamp(64px,8vw,104px) clamp(20px,6vw,80px)}
 .winter-price{display:flex;flex-direction:column;align-items:flex-start;gap:14px;background:var(--ink);color:var(--paper);border-radius:8px;padding:clamp(24px,4vw,40px)}
 .winter-price small{opacity:.85;line-height:1.5}
 @media(max-width:860px){.winter{grid-template-columns:minmax(0,1fr)}}
+
+/* Portrait */
+.founder-me{background:var(--sand);display:grid;grid-template-columns:minmax(0,300px) minmax(0,620px);gap:clamp(24px,5vw,64px);align-items:center}
+.founder-me img{width:100%;height:auto;border-radius:8px;display:block}
+.founder-call a{font-weight:700;color:var(--copper);white-space:nowrap}
+@media(max-width:860px){.founder-me{grid-template-columns:minmax(0,1fr)}.founder-me img{max-width:260px}}
